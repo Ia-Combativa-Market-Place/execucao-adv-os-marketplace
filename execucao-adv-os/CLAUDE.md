@@ -8,8 +8,8 @@
 ## Identidade
 
 - **Plugin name (slug):** `execucao-adv-os`
-- **Marketplace publico:** `https://github.com/sbroggioadv/execucao-adv-os-marketplace`
-- **Source privado:** `https://github.com/sbroggioadv/execucao-adv-os`
+- **Marketplace publico:** `https://github.com/Ia-Combativa-Market-Place/execucao-adv-os-marketplace`
+- **Source privado:** `https://github.com/luissbroggio/execucao-adv-os`
 - **Modelo comercial:** ORDER BUMP Kirvano — R$ 29,80
 - **Posicionamento:** overdelivery proposital — 22 skills end-to-end
   no preco de order bump.
